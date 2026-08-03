@@ -1,9 +1,4 @@
 # A Constraint-Aware Many-Objective Path Planning System for Mobile Robots in Dynamic Environments
-
-**Authors:** Muhammad Amjad, Shouwen Yao, Md Faishal Rahaman, Changsong Zheng  
-**Affiliation:** School of Mechanical Engineering, Beijing Institute of Technology  
-**Submitted to:** *Expert Systems with Applications*
-
 ## About the Paper
 
 This repository accompanies the research paper *"A Constraint-Aware Many-Objective Path Planning System for Mobile Robots in Dynamic Environments"*. The paper presents an expert navigation system that performs time-budgeted many-objective path planning for mobile robots, balancing seven conflicting objectives—path length, curvature, obstacle clearance, smoothness, localization uncertainty, energy consumption, and stability—under strict onboard computational constraints. The core contribution is a constraint-aware evolutionary optimization framework that integrates feasibility-first constraint handling, clearance repair and clearance-aware mutation, a hybrid geometric initialization strategy, a validated physics-based energy model, a data-driven learned uncertainty model, and dynamic obstacle tracking. Extensive real-world validation on a Scout Mini UGV across 40 trials in four environments demonstrates robust collision-free navigation and practical onboard performance.
